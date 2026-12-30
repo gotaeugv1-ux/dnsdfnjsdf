@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김도아, 아이패드 압수 사건</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="room">
+  <div id="window"><i></i></div>
+  <div id="board">수학 시간<small>오후 1시 30분</small></div>
+
+  <div id="teacher" aria-label="여자 선생님">
+    <div class="hair"></div><div class="face"><b></b><b></b><em></em></div><div class="body"></div>
+  </div>
+
+  <div id="student" aria-label="김도아">
+    <div class="hair"></div><div class="face"><b></b><b></b><em></em></div><div class="body"></div>
+    <span>김도아</span>
+  </div>
+
+  <div id="desk"></div>
+
+  <section id="ipad" hidden>
+    <header>포켓몬 챔피언스</header>
+    <div class="fighter">상대 몬스터 <meter id="foe" min="0" max="100" value="100"></meter><div class="mon enemy"></div></div>
+    <div class="fighter"><div class="mon mine"></div>도아의 몬스터</div>
+    <div class="moves">
+      <button data-move="attack">공격</button>
+      <button data-move="special">필살기</button>
+      <button data-move="hide">책 밑에 숨기기</button>
+    </div>
+  </section>
+
+  <div id="talk" aria-live="polite">
+    <p id="line">점심 먹고 난 수학 시간. 김도아의 책상 밑에는 아이패드가 있다.</p>
+    <button id="start">시작</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
